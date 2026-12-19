@@ -45,3 +45,5 @@ RN-003: Recargo por Antigüedad del Bien
 4. Control de Cambios
 
 • v1.0 (19/12/2026): Creación inicial del documento con reglas base de suscripción.
+
+Actualización dudas
